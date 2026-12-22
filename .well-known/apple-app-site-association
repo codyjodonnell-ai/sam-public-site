@@ -1,0 +1,8 @@
+{
+  "applinks": {
+    "details": [{
+      "appIDs": ["774Q7HH63J.com.codyodonnell.sam.cleanroom"],
+      "components": [{"/": "/plaid/*"}]
+    }]
+  }
+}
